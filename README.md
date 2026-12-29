@@ -1,113 +1,146 @@
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Diego Rojas - Backend Developer" />
+</p>
 
 # Hi there! 👋 I'm Diego Rojas
 
-### Backend Developer | Java • Spring Boot • PostgreSQL
+### Backend Developer | Java • Python • Spring Boot
 
-I'm a Civil Structural Engineer transitioning into Software Engineering, with a strong focus on Backend Development.
+I'm a Backend Developer with a background in Civil Structural Engineering, focused on building reliable, maintainable, and well-tested backend applications.
 
-I enjoy designing and building REST APIs, solving complex problems, and writing clean, maintainable, and well-tested code.
+I enjoy designing REST APIs, solving complex technical problems, and applying software engineering best practices to create practical solutions.
 
-My engineering background has strengthened my analytical thinking and problem-solving skills, which I now apply to software development.
+My experience includes developing backend applications with Java, Spring Boot, and PostgreSQL, as well as working with Docker and automated testing.
 
-I'm passionate about Java, Spring Boot, software architecture, and contributing to Open Source projects.
+I'm also passionate about Open Source and continuously improving my skills through real-world software development projects.
 
 🌎 Based in Chile | Open to Remote Opportunities
+
+💼 [LinkedIn](https://www.linkedin.com/in/diegorojasf/) | 🐙 [GitHub](https://github.com/diegorojasfaundez139)
+
+🤝 **Open Source Contributor** — Actively contributing to real-world projects, collaborating with developers, and improving existing codebases through bug fixes, enhancements, and tests.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+**Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  
+</p>
 
-### Backend Development
+**Backend Development**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Framework](https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" />
+</p>
 
-### Databases
+**Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
 
-### Testing
+**Testing**
 
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-83A83B?style=for-the-badge)
-![MockMvc](https://img.shields.io/badge/MockMvc-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=testcontainers&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MockMvc-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
 
-### Tools & DevOps
+**Tools & DevOps**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
 
 ---
 
-## 📌 Featured Projects
+## 📚 Currently Learning
 
-### 📚 Biblioteca API
+- ☕ Advanced Java and Spring Boot
+- 🏗️ Software Architecture and Design Patterns
+- 🧪 Unit and Integration Testing
+- 🐳 Docker and Containerization
+- ☸️ Kubernetes and Distributed Systems
+- 🤝 Open Source Collaboration
 
-A RESTful API developed with Java and Spring Boot for managing books, users, and loans.
+---
 
+## 🚀 Featured Projects
+
+### 📚 [Biblioteca API](https://github.com/diegorojasfaundez139/biblioteca-api)
+
+REST API developed with Java 21 and Spring Boot to manage books, users, and library loans.
+
+**Key features:**
+
+- 16 REST endpoints.
 - CRUD operations and search functionality.
-- PostgreSQL database integration.
+- PostgreSQL integration with Spring Data JPA.
 - Input validation and centralized exception handling.
-- Docker Compose for containerized development.
-- Automated testing with JUnit, Mockito, and Testcontainers.
-- CI/CD with GitHub Actions.
+- Docker Compose environment.
+- Automated testing with JUnit, Mockito, MockMvc, and Testcontainers.
+- GitHub Actions integration.
 
-**Tech Stack:** Java · Spring Boot · PostgreSQL · Docker · JUnit · Mockito · Testcontainers
-
-[View Repository](https://github.com/diegorojasfaundez139/biblioteca-api)
+**Technologies:** Java 21 · Spring Boot · PostgreSQL · Docker · JUnit · Mockito
 
 ---
 
 ## 🌍 Open Source Contributions
 
-I actively contribute to open-source projects by fixing bugs, improving existing functionality, writing tests, and helping maintain software quality.
+I actively contribute to open-source projects, focusing on bug fixes, testing, maintainability, and software architecture.
 
-### 🚀 Contributions
-
-**[Spring Integration #12055](https://github.com/spring-projects/spring-integration/pull/12055)**
-
-Extract JSON support into a dedicated `spring-integration-json` module, improving modularity and dependency management.
-
-**[Buho API #13](https://github.com/AngelNavarroR/buho-api/pull/13)**
-
-Prevent duplicate warning logs when handling invalid filters and improve logging behavior with automated tests.
-
-**[Aither #187](https://github.com/watashi-00/Aither/pull/187)**
-
-Split native prebuilt binaries into platform-specific optional packages, reducing the main SDK package size.
-
-**[webforJ #1879](https://github.com/webforj/webforj/pull/1879)**
-
-Fix option index normalization in `TextFieldSpinner` and add regression tests to ensure consistent behavior.
+| Project | Contribution | Pull Request |
+|---|---|---|
+| **Spring Integration** | Extracted JSON support into a dedicated module (`spring-integration-json`). | [#12055](https://github.com/spring-projects/spring-integration/pull/12055) |
+| **Buho API** | Improved logging to avoid duplicate warnings for invalid filters. | [#13](https://github.com/AngelNavarroR/buho-api/pull/13) |
+| **Aither** | Separated native binaries into optional platform-specific packages. | [#187](https://github.com/watashi-00/Aither/pull/187) |
+| **webforJ** | Fixed the option index behavior in `TextFieldSpinner` and added regression tests. | [#1879](https://github.com/webforj/webforj/pull/1879) |
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diegorojasfaundez139&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegorojasfaundez139&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=diegorojasfaundez139&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=diegorojasfaundez139&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
 </p>
 
 ---
 
-## 📫 Let's Connect
+## 📈 Contribution Activity
 
-- 💼 LinkedIn: [Diego Rojas](https://www.linkedin.com/in/diegorojasf/)
-- 🐙 GitHub: [@diegorojasfaundez139](https://github.com/diegorojasfaundez139)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diegorojasfaundez139&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 📫 Let's Connect!
+
+I'm open to discussing Backend Development, Java, Python, Open Source, and remote job opportunities.
+
+- 💼 **LinkedIn:** [linkedin.com/in/diegorojasf](https://www.linkedin.com/in/diegorojasf/)
+- 📧 **Email:** [diego.rojas.faundez@gmail.com](mailto:diego.rojas.faundez@gmail.com)
+- 🐙 **GitHub:** [github.com/diegorojasfaundez139](https://github.com/diegorojasfaundez139)
+- 🌎 **Location:** Talca, Chile | Open to Remote Opportunities
+
+---
+
+<p align="center">
+  <i>Building, learning, and contributing to better software. 🚀</i>
+</p>
