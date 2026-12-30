@@ -22,6 +22,7 @@ I'm also passionate about Open Source and continuously improving my skills throu
 
 ---
 
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -110,6 +111,20 @@ I actively contribute to open-source projects, focusing on bug fixes, testing, m
 | **Buho API** | Improved logging to avoid duplicate warnings for invalid filters. | [#13](https://github.com/AngelNavarroR/buho-api/pull/13) |
 | **Aither** | Separated native binaries into optional platform-specific packages. | [#187](https://github.com/watashi-00/Aither/pull/187) |
 | **webforJ** | Fixed the option index behavior in `TextFieldSpinner` and added regression tests. | [#1879](https://github.com/webforj/webforj/pull/1879) |
+
+---
+
+## Research & Publications
+
+**First Author** — *Bulletin of Earthquake Engineering* (2023)
+
+**Influence of the anchorage shear hysteresis on the seismic response of nonstructural components in RC buildings**
+
+D. Rojas, P. Quintana Gallo, A. Pürgstaller, S. Bianchi, J. Ciurlanti, S. Pampanin, and K. Bergmeister.
+
+- Published in *Bulletin of Earthquake Engineering*, Volume 21, Issue 7, pp. 3399–3432.
+- Numerical research on the influence of anchorage shear hysteresis on the seismic response of nonstructural components in reinforced concrete buildings.
+- [Read the scientific paper (DOI)](https://doi.org/10.1007/s10518-023-01642-w).
 
 ---
 
